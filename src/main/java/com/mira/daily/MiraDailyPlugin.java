@@ -73,7 +73,7 @@ public final class MiraDailyPlugin extends JavaPlugin implements Listener {
                 leaderboards == null
                         ? "Daily calendar, streaks, statistics and milestones ready"
                         : "Daily calendar, streaks, milestones and Leaderboards publishing ready");
-        getLogger().info("MiraDaily v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
+        getLogger().info("MiraDaily v" + getDescription().getVersion() + " enabled using timezone " + zone + ".");
     }
 
     @Override
@@ -694,7 +694,7 @@ public final class MiraDailyPlugin extends JavaPlugin implements Listener {
 
         @Override public @NotNull String getIdentifier() { return "miradaily"; }
         @Override public @NotNull String getAuthor() { return "FiveS"; }
-        @Override public @NotNull String getVersion() { return plugin.getPluginMeta().getVersion(); }
+        @Override public @NotNull String getVersion() { return plugin.getDescription().getVersion(); }
         @Override public boolean persist() { return true; }
 
         @Override
