@@ -63,6 +63,6 @@ tasks.withType<JavaCompile>().configureEach {
     options.release.set(bytecodeJavaVersion.get())
 }
 
-tasks.jar { archiveFileName.set("MiraDaily-${project.version}.jar") }
+tasks.jar { archiveFileName.set("MiraDaily_1.18.2.jar") }
 
 tasks.processResources { filesMatching("plugin.yml") { expand("version" to project.version) } }
