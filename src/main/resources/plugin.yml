@@ -1,7 +1,7 @@
 name: MiraDaily
 version: ${version}
 main: com.mira.daily.MiraDailyPlugin
-api-version: '1.21'
+api-version: '1.18'
 author: FiveS
 description: Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
 depend: [MiraCore]
