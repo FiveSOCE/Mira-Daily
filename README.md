@@ -2,26 +2,20 @@
 
 Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
 
-The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
-
 ## Downloads and compatibility
 
-| Server target | Java | Release artifact | Download |
+| Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraDaily_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Daily/releases/download/dev-1.18.2/MiraDaily_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | 21 baseline; Paper 26.2 may require Java 25 | No modern release JAR verified | [Browse releases](https://github.com/FiveSOCE/Mira-Daily/releases) |
+| **Paper 1.21.11–26.2** | 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Browse releases](https://github.com/FiveSOCE/Mira-Daily/releases) |
+
+**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+
+**Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Daily/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Daily) · [All releases](https://github.com/FiveSOCE/Mira-Daily/releases)
 
-## Download
-
-**Latest compatibility release: v0.1.3**
-
-[**Download MiraDaily-0.1.3.jar**](https://github.com/FiveSOCE/Mira-Daily/releases/download/v0.1.3/MiraDaily-0.1.3.jar)
-
-[View all releases](https://github.com/FiveSOCE/Mira-Daily/releases)
-
-## Requirements / Dependencies
+## Dependencies and installation
 
 - Paper 1.21.11
 - Java 21
@@ -91,4 +85,3 @@ Global/reset placeholders:
 ## Integration
 
 MiraDaily registers its `MiraDailyApi` through both Bukkit ServicesManager and MiraCore. Integrations can query claim availability, current/best streak, total claims, protections, calendar position, next reward day, last claim, reset time and timezone. When MiraLeaderboards is installed, MiraDaily publishes stable UUID-backed `daily_streak`, `daily_best_streak` and `daily_total_claims` boards.
-
