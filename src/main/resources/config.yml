@@ -22,7 +22,7 @@ leaderboards:
   total-claims-board: "daily_total_claims"
 
 messages:
-  prefix: '&5&lMira &8>> &r'
+  prefix: '&5&lValkyria &8>> &r'
   claimed: '&aDaily reward claimed! &7Streak: &f%streak%'
   already-claimed: '&eYou have already claimed today''s reward.'
   protection-used: '&eA streak protection was used to preserve your streak.'

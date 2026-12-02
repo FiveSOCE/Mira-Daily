@@ -1,20 +1,32 @@
-name: MiraDaily
+name: ValkyriaDaily
+provides: [MiraDaily]
 version: ${version}
-main: com.mira.daily.MiraDailyPlugin
+main: com.valkyria.daily.ValkyriaDailyPlugin
 api-version: '1.21'
 author: FiveS
-description: Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
+description: Daily reward calendar, streaks and milestone integration for the Valkyria ecosystem.
 depend: [MiraCore]
 softdepend: [PlaceholderAPI, MiraLeaderboards]
 commands:
   daily:
     description: Open or use daily rewards.
     usage: /daily [claim|streak]
-  mdaily:
-    description: Manage MiraDaily.
-    usage: /mdaily <protection|reset|reload|status>
+  valkyriadaily:
+    aliases: [mdaily, miradaily, vdaily]
+    description: Manage ValkyriaDaily.
+    usage: /valkyriadaily <protection|reset|reload|status>
 permissions:
   miradaily.use:
     default: true
   miradaily.admin:
     default: op
+
+  valkyriadaily.use:
+    default: false
+    children:
+      miradaily.use: true
+
+  valkyriadaily.admin:
+    default: false
+    children:
+      miradaily.admin: true

@@ -1,4 +1,4 @@
-# MiraDaily
+# ValkyriaDaily
 
 Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
 
@@ -6,14 +6,14 @@ Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraDaily_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Daily/releases/download/dev-1.18.2/MiraDaily_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Browse releases](https://github.com/FiveSOCE/Mira-Daily/releases) |
+| **Paper 1.18.2** | 17 | `MiraDaily_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Daily/releases/download/dev-1.18.2/MiraDaily_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaDaily_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Daily/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Daily/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Daily) · [All releases](https://github.com/FiveSOCE/Mira-Daily/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Daily/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Daily) · [All releases](https://github.com/FiveSOCE/Valkyria-Daily/releases)
 
 ## Dependencies and installation
 
@@ -23,7 +23,7 @@ Daily reward calendar, streaks and milestone integration for the Mira ecosystem.
 - PlaceholderAPI optional
 - MiraLeaderboards optional for streak/claim ranking mirrors
 
-## How MiraDaily Works
+## How ValkyriaDaily Works
 
 Players open a configurable reward calendar and claim the reward available for the current day. Claims and streak state persist across restarts. Rewards are command-driven, allowing the calendar to grant money, items, crate keys, tags or anything else exposed through server commands.
 
@@ -84,4 +84,8 @@ Global/reset placeholders:
 
 ## Integration
 
-MiraDaily registers its `MiraDailyApi` through both Bukkit ServicesManager and MiraCore. Integrations can query claim availability, current/best streak, total claims, protections, calendar position, next reward day, last claim, reset time and timezone. When MiraLeaderboards is installed, MiraDaily publishes stable UUID-backed `daily_streak`, `daily_best_streak` and `daily_total_claims` boards.
+ValkyriaDaily registers its `MiraDailyApi` through both Bukkit ServicesManager and MiraCore. Integrations can query claim availability, current/best streak, total claims, protections, calendar position, next reward day, last claim, reset time and timezone. When MiraLeaderboards is installed, ValkyriaDaily publishes stable UUID-backed `daily_streak`, `daily_best_streak` and `daily_total_claims` boards.
+
+## Migration compatibility
+
+Legacy API and event classes, permission nodes, placeholders, timezone settings, daily claims, streaks and protection records remain supported. `/valkyriadaily` retains `/mdaily`. Existing data is copied without overwriting destination files. Back up both data directories and never install both JARs.

@@ -35,8 +35,8 @@ import java.io.IOException;
 import java.time.*;
 import java.util.*;
 
-public final class MiraDailyPlugin extends JavaPlugin implements Listener {
-    private static final String PREFIX = "&5&lMira &8>> &r";
+public class MiraDailyPlugin extends JavaPlugin implements Listener {
+    private static final String PREFIX = "&5&lValkyria &8>> &r";
 
     private MiraCore core;
     private DailyService daily;
@@ -58,9 +58,9 @@ public final class MiraDailyPlugin extends JavaPlugin implements Listener {
 
         getServer().getPluginManager().registerEvents(this, this);
         Objects.requireNonNull(getCommand("daily")).setExecutor(this);
-        Objects.requireNonNull(getCommand("mdaily")).setExecutor(this);
+        Objects.requireNonNull(getCommand("valkyriadaily")).setExecutor(this);
         Objects.requireNonNull(getCommand("daily")).setTabCompleter(this);
-        Objects.requireNonNull(getCommand("mdaily")).setTabCompleter(this);
+        Objects.requireNonNull(getCommand("valkyriadaily")).setTabCompleter(this);
 
         if (Bukkit.getPluginManager().isPluginEnabled("PlaceholderAPI")) {
             new DailyPlaceholders(this).register();
@@ -73,7 +73,7 @@ public final class MiraDailyPlugin extends JavaPlugin implements Listener {
                 leaderboards == null
                         ? "Daily calendar, streaks, statistics and milestones ready"
                         : "Daily calendar, streaks, milestones and Leaderboards publishing ready");
-        getLogger().info("MiraDaily v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
+        getLogger().info("ValkyriaDaily v" + getPluginMeta().getVersion() + " enabled using timezone " + zone + ".");
     }
 
     @Override
